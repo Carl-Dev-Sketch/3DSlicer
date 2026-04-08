@@ -50,7 +50,7 @@ if(NOT DEFINED DCMTK_DIR AND NOT Slicer_USE_SYSTEM_${proj})
 
   ExternalProject_SetIfNotDefined(
     Slicer_${proj}_GIT_REPOSITORY
-    "${EP_GIT_PROTOCOL}://git.dcmtk.org/dcmtk"
+    "https://github.com/DCMTK/dcmtk.git"
     QUIET
     )
 
